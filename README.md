@@ -1,1 +1,0 @@
-# smart-ocr-print-pen
